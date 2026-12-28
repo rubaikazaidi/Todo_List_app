@@ -47,8 +47,7 @@ my-tasks/
 │
 ├── app.py
 ├── tasks.json
-├── screenshots/
-│   └── app-preview.png
+├── app-preview.jpeg
 └── README.md
 ```
 
