@@ -4,6 +4,13 @@
 A lightweight desktop To-Do List application built using Python and Tkinter. Designed with a minimalist, macOS-inspired dark interface, the app provides a simple and convenient way to organise everyday tasks.
 
 ---
+## ✦ Why I Created This
+
+I wanted a simple to-do list that I could keep open on my screen throughout the day, so I wouldn't have to switch between applications or go through multiple steps just to add or remove a task.
+
+I also wanted it to feel like a natural part of my workspace. Since I spend a lot of time using my laptop and other tech, I wanted an interface that complemented their aesthetics rather than looking tacky or out of place.
+
+The idea was to create something that was always accessible, easy to use and visually minimal. No unnecessary features, no complicated menus, just a small application that does exactly what I need it to.
 
 ## ✦ Preview
 
@@ -23,13 +30,6 @@ A lightweight desktop To-Do List application built using Python and Tkinter. Des
 - **Persistent Storage:** Tasks are saved locally in a JSON file and automatically loaded when the app is reopened.
 - **Minimalist Interface:** A compact, dark-themed interface with custom rounded buttons, designed to complement the aesthetics of a Mac desktop.
 
-## ✦ Why I Created This
-
-I wanted a simple to-do list that I could keep open on my screen throughout the day, so I wouldn't have to switch between applications or go through multiple steps just to add or remove a task.
-
-I also wanted it to feel like a natural part of my workspace. Since I spend a lot of time using my laptop and other tech, I wanted an interface that complemented their aesthetics rather than looking tacky or out of place.
-
-The idea was to create something that was always accessible, easy to use and visually minimal. No unnecessary features, no complicated menus, just a small application that does exactly what I need it to.
 
 ## ✦ Tech Stack
 
