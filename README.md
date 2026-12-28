@@ -18,7 +18,7 @@ The idea was to create something that was always accessible, easy to use and vis
   <img src="app-preview.jpeg" width="250">
 </p>
 
-*The app running on macOS.*
+*The app running on macOS Dark Mode*
 
 ---
 
