@@ -6,7 +6,7 @@ A lightweight desktop To-Do List application built using Python and Tkinter. Des
 ---
 ## ✦ Why I Created This
 
-I wanted a simple to-do list that I could keep open on my screen throughout the day, so I wouldn't have to switch between applications or go through multiple steps just to add or remove a task.
+During Grade 11, I wanted a simple to-do list that I could keep open on my screen throughout the day, so I wouldn't have to switch between applications or go through multiple steps just to add or remove a task.
 
 I also wanted it to feel like a natural part of my workspace. Since I spend a lot of time using my laptop and other tech, I wanted an interface that complemented their aesthetics rather than looking tacky or out of place.
 
