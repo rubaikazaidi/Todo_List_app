@@ -7,7 +7,7 @@ A lightweight desktop To-Do List application built using Python and Tkinter. Des
 
 ## ✦ Preview
 
-![App Screenshot](app-preview.png)
+![App Screenshot](app-preview.jpeg)
 
 *The app running on macOS Dark Mode*
 
