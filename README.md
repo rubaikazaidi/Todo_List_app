@@ -1,76 +1,94 @@
-# 📝 To-Do List Application
+# my tasks.
+### A Minimalist Desktop To-Do List App
 
-A simple desktop-based To-Do List application built using Python and `ttkbootstrap`. The application allows users to add, delete, and manage daily tasks through a clean graphical user interface, with tasks automatically saved locally for future sessions.
+A lightweight desktop To-Do List application built using Python and Tkinter. Designed with a minimalist, macOS-inspired dark interface, the app provides a simple and convenient way to organise everyday tasks.
 
-## ✨ Features
+---
 
-- **Add Tasks:** Enter and add new tasks to your to-do list.
+## ✦ Preview
+
+![App Screenshot](app-preview.png)
+
+*The app running on macOS Dark Mode*
+
+---
+
+## ✦ Features
+
+- **Add Tasks:** Quickly add tasks using the input field or press Enter.
 - **Delete Tasks:** Select and remove individual tasks.
-- **Clear All:** Remove all tasks from the list at once.
-- **Persistent Storage:** Tasks are saved in a local JSON file and automatically loaded when the application is reopened.
-- **User-Friendly Interface:** A clean and minimal GUI built with `ttkbootstrap`.
+- **Clear All:** Remove all tasks at once.
+- **Persistent Storage:** Tasks are saved locally in a JSON file and automatically loaded when the app is reopened.
+- **Minimalist Interface:** A compact, dark-themed interface with custom rounded buttons, designed to complement the aesthetics of a Mac desktop.
 
-## 🛠️ Technologies Used
+## ✦ Why I Created This
 
-- **Python** – Core programming language.
-- **Tkinter** – GUI framework.
-- **ttkbootstrap** – Modern styling and themed widgets.
-- **JSON** – Local data storage.
+I wanted a simple to-do list that I could keep open on my screen throughout the day, so I wouldn't have to switch between applications or go through multiple steps just to add or remove a task.
 
-## 📋 Requirements
+I also wanted it to feel like a natural part of my workspace. Since I spend a lot of time using my laptop and other tech, I wanted an interface that complemented their aesthetics rather than looking tacky or out of place.
 
-- Python 3.x
-- ttkbootstrap
+The idea was to create something that was always accessible, easy to use and visually minimal. No unnecessary features, no complicated menus, just a small application that does exactly what I need it to.
 
-## ⚙️ Installation & Setup
+## ✦ Tech Stack
 
-1. Clone this repository:
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Tkinter | GUI development |
+| ttkbootstrap | Window styling |
+| JSON | Local task storage |
 
-   ```bash
-   git clone https://github.com/your-username/your-repository.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd your-repository
-   ```
-
-3. Install the required dependency:
-
-   ```bash
-   pip install ttkbootstrap
-   ```
-
-4. Run the application:
-
-   ```bash
-   python todo.py
-   ```
-
-## 📁 Project Structure
+## ✦ Project Structure
 
 ```text
-To-Do-List/
+my-tasks/
 │
-├── todo.py       # Main application
-├── tasks.json    # Automatically generated task storage
-└── README.md     # Project documentation
+├── app.py
+├── tasks.json
+├── screenshots/
+│   └── app-preview.png
+└── README.md
 ```
 
-*Note: `tasks.json` is automatically created when tasks are saved for the first time.*
+## ✦ Getting Started
 
-## 💾 Data Storage
+### 1. Clone the repository
 
-The application uses Python's built-in `json` module to store tasks locally. This allows previously added tasks to remain available even after the application is closed and reopened.
+```bash
+git clone YOUR_REPOSITORY_URL
+```
 
-## 🚀 Future Improvements
+### 2. Navigate to the project folder
 
-- Add task completion checkboxes.
-- Introduce task categories and priorities.
-- Add deadlines and reminders.
-- Improve the interface with additional themes and customization options.
+```bash
+cd my-tasks
+```
 
-## 📄 License
+### 3. Install dependencies
 
-This project is open-source and available for personal and educational use.
+```bash
+pip install ttkbootstrap
+```
+
+### 4. Run the application
+
+```bash
+python3 app.py
+```
+
+## ✦ What I Learned
+
+Through this project, I explored:
+
+- Building graphical user interfaces using Tkinter.
+- Organising application logic using Python functions.
+- Handling user interactions through event binding.
+- Saving and retrieving information using JSON.
+- Customising GUI elements and drawing rounded buttons using Tkinter Canvas.
+- Managing local files using Python's `os` module.
+
+---
+
+*A little less clutter, a little more organisation.*
+
+**Built with Python.**
